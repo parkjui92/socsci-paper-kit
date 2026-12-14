@@ -1,14 +1,16 @@
 # socsci-paper-kit
 
-[![Version](https://img.shields.io/badge/version-0.11.0-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.12.0-blue.svg)](CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-Plugin-purple.svg)
 
 [한국어](README.md) · **English**
 
-A [Claude Code](https://claude.com/claude-code) plugin that writes a social science paper for you, start to finish.
+A [Claude Code](https://claude.com/claude-code) plugin for social science research design, citation checks, and responses to peer review.
 
-Give it a topic and it works out the research question and hypotheses, finds the prior literature, writes the body, and produces a submission-ready Word file (`.docx`) plus Markdown. Six AIs split the work, and one of them **only reviews** — so the AI that wrote the text can never sign off on its own work. That's the whole idea.
+Compare a draft’s claims with the passages it cites, trace estimates back to analysis outputs, and check whether a revision answers each reviewer comment. Authors decide what to claim, revise, and submit.
+
+The review check requires Python 3.8+ and uses only its standard library. It compares the reviewed file’s SHA-256 digest with the current design or draft and checks the recorded decision. An edit invalidates the previous approval. The check cannot assess the evidence or authenticate the reviewer.
 
 ## What makes it different
 
@@ -38,7 +40,7 @@ Design → 🚦Check 1 → ★You confirm the outline and hypotheses
 
 It **stops twice.** The first stop looks at direction before any writing happens: hypotheses nothing could confirm, research questions nothing could answer, concepts that are named but never pinned down to something you can actually count or measure. Leave those in and finish the paper, and there's no cheap way back.
 
-The second stop reviews the finished draft, because polished writing is hard to doubt on your own. It's done by **a different AI that didn't write anything**, and that AI **can read but not edit** — with no power to change the text, it has no way to quietly smooth a problem over.
+A separate reviewer reads the draft and returns findings. The lead saves the review. Word export requires the separate `docx` skill. Markdown remains available without it.
 
 The review asks five things: ① did it actually answer the research question and hypotheses ② are the citations and sources real ③ does the argument hold together ④ is the method sound ⑤ does the Korean read well. Number ② is the center of gravity. Papers built on numbers (statistical work, citation-data studies) get a stricter version that asks what exactly was measured and how, whether there's real ground for a causal claim, and whether the write-up overstates what the results show.
 

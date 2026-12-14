@@ -67,7 +67,7 @@ LLM에게 논문 초안을 맡겨 본 사람은 대개 문장 품질에는 만�
 
 **게이트가 두 번인 이유.** 두 실패의 성격이 다르기 때문이다. 게이트1은 *방향*을 막는다 — 검증 못 할 가설, 답 못 할 RQ, 확보 못 할 데이터를 착수 전에 걷어낸다. 게이트2는 *과신*을 막는다 — 다 쓰고 나면 초안이 그럴듯해 보여서 자기 인용을 의심하기 어려워진다.
 
-검수자는 **집필자와 다른 에이전트**이고 READ-ONLY다. 본문을 직접 고치지도, 집필을 다른 에이전트에 재위임하지도 않는다. 자기가 쓴 것을 자기가 통과시키는 구조를 원천 차단한다. 두 게이트 모두 **개정 최대 2회**이고, 그래도 안 풀리는 항목은 "잔여 리스크"로 기록하고 진행한다 — 완벽주의로 파이프라인을 세우지 않는다.
+검토관은 원고를 읽고 의견을 리더에게 반환한다. 최대 두 번 개정한 뒤에도 필수 지적이 남으면 미승인 상태로 사용자에게 보고한다.
 
 **5축 초안검수** — ①RQ·가설 충족 ②근거·출처 무결성 ③논리 정합성 ④방법론 타당성 ⑤한국어 교열.
 
@@ -280,7 +280,7 @@ Research design (designer: RQ, hypotheses, variables, operational
 
 **Why two gates.** The two failures are different in kind. Gate 1 protects *direction* — it clears out untestable hypotheses, unanswerable RQs, and data you will never actually obtain, before anyone spends effort. Gate 2 protects against *overconfidence* — a finished draft reads convincingly, and it is hard to suspect your own citations.
 
-The reviewer is **a different agent from the writer** and is read-only. It does not edit the manuscript and does not delegate writing to another agent. That structurally prevents anyone from passing their own work. Both gates cap revision at **two rounds**; anything still unresolved is logged as "residual risk" and the pipeline proceeds — perfectionism is not allowed to stall it.
+A separate reviewer returns findings to the lead. If required changes remain after two rounds, the lead reports the unresolved items and withholds approval.
 
 **The five review axes** — ① RQ and hypothesis fulfillment ② evidence and source integrity ③ logical coherence ④ methodological validity ⑤ Korean-language copy-editing.
 
